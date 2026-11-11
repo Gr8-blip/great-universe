@@ -1,5 +1,5 @@
 import { motion, useReducedMotion } from "motion/react";
-import { ArrowRight, ArrowUpRight, Calculator, Bot, GraduationCap } from "lucide-react"
+import { ArrowRight, ArrowUpRight, Bot, GraduationCap } from "lucide-react"
 import { projects } from "../data/projects"
 import ConstructsBg from "../assets/img/ConstructsBg.png"
 import CollabScreenshot from "../assets/img/collab-dashboard.png"

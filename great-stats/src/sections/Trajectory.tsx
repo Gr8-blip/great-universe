@@ -1,7 +1,6 @@
 import { motion, useReducedMotion, useScroll, useSpring } from "motion/react";
 import { useRef } from "react";
 import {
-    ArrowRight,
     Code2,
     Rocket,
     CheckCircle2,
