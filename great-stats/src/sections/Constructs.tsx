@@ -187,6 +187,7 @@ function Constructs() {
                                                 <div className="rounded-xl bg-gradient-to-r from-electric to-orbital p-[1px] h-12">
                                                     <a
                                                         href={featuredProject.github}
+                                                        target="_blank"
                                                         className="flex items-center gap-3 rounded-[11px] bg-void px-6 h-11.5 text-electric hover:bg-orbital hover:text-starlight transition-colors duration-300"
                                                     >
                                                         GITHUB

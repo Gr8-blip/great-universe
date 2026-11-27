@@ -17,8 +17,7 @@ export const projects: Project[] = [
       description: "A real-time collaboration platform.",
       technologies: ["React", "Django", "WebSockets"],
       featured: true,
-      liveUrl: "blabla",
-      github: "YESSIR",
+      github: "https://github.com/Gr8-blip/Collab",
     },
     {
       id: "taskvo",
